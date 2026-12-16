@@ -1,0 +1,13 @@
+[package]
+name = "iron_fuel"
+version = "0.1.0"
+edition = "2024"
+description = "IRON FUEL - a gym-themed calorie calculator with an offline AI meal-plan generator"
+license = "MIT"
+
+[dependencies]
+eframe = "0.38"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
